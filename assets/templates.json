@@ -1,0 +1,551 @@
+{
+ "servicingTypes": [
+  "BF",
+  "WAI",
+  "TR",
+  "PTR",
+  "QTR",
+  "AF",
+  "POPR",
+  "REFUELING / DEFUELING",
+  "CONFI",
+  "OTHERS (PLEASE SPECIFY BELOW)"
+ ],
+ "ops": [
+  {
+   "id": "op1",
+   "title": "JFS PNEUMATIC SERVICING",
+   "segs": [
+    "JFS PNEUMATIC SERVICING CARRIED OUT \nI.A.W SN1F-16CJ-2-12JG-00-1 \nTEAM MEMBERS:",
+    " "
+   ],
+   "labels": [
+    "TEAM MEMBERS"
+   ]
+  },
+  {
+   "id": "op2",
+   "title": "ALT LANDING GEAR/ARRESTOR HOOK PNEUMATIC SERVICING",
+   "segs": [
+    "ALT LANDING GEAR/ARRESTOR HOOK PNEUMATIC SERVICING  CARRIED OUT I.A.W SN1F-16CJ-2-12JG-00-1 \nTEAM MEMBERS:",
+    " "
+   ],
+   "labels": [
+    "TEAM MEMBERS"
+   ]
+  },
+  {
+   "id": "op3",
+   "title": "ENG OIL SERVICING",
+   "segs": [
+    "ENG OIL SERVICING CARRIED OUT \nI.A.W SN1F-16CJ-2-12JG-00-1 \nTEAM MEMBERS:",
+    " "
+   ],
+   "labels": [
+    "TEAM MEMBERS"
+   ]
+  },
+  {
+   "id": "op4",
+   "title": "HYD SYS A/B PNEUMATIC SERVICING",
+   "segs": [
+    "HYD SYS A/B PNEUMATIC SERVICING CARRIED OUT\nI.A.W SN1F-16CJ-2-12JG-00-1\nTEAM MEMBERS:",
+    ""
+   ],
+   "labels": [
+    "TEAM MEMBERS"
+   ]
+  },
+  {
+   "id": "op5",
+   "title": "HYD SYS A/B FLUID SERVICING",
+   "segs": [
+    "HYD SYS A/B FLUID SERVICING CARRIED OUT\nI.A.W SN1F-16CJ-2-12JG-00-1\nTEAM MEMBERS:",
+    ""
+   ],
+   "labels": [
+    "TEAM MEMBERS"
+   ]
+  },
+  {
+   "id": "op6",
+   "title": "NOSE TIRE SERVICING",
+   "segs": [
+    "NOSE TIRE SERVICING CARRIED OUT\nI.A.W SN1F-16CJ-2-12JG-00-1\nTEAM MEMBERS:",
+    ""
+   ],
+   "labels": [
+    "TEAM MEMBERS"
+   ]
+  },
+  {
+   "id": "op7",
+   "title": "LH MAIN WHEEL TIRE SERVICING",
+   "segs": [
+    "LH MAIN WHEEL TIRE SERVICING CARRIED OUT \nI.A.W SN1F-16CJ-2-12JG-00-1\nTEAM MEMBERS:",
+    ""
+   ],
+   "labels": [
+    "TEAM MEMBERS"
+   ]
+  },
+  {
+   "id": "op8",
+   "title": "RH MAIN WHEEL TIRE SERVICING",
+   "segs": [
+    "RH MAIN WHEEL TIRE SERVICING CARRIED OUT \nI.A.W SN1F-16CJ-2-12JG-00-1 \nTEAM MEMBERS:",
+    " "
+   ],
+   "labels": [
+    "TEAM MEMBERS"
+   ]
+  },
+  {
+   "id": "op9",
+   "title": "LOX",
+   "segs": [
+    "LOX S/N:",
+    " \nREMOVED/INSTALLED \nI.A.W SN1F-16CJ-2-35JG-00-1 \nTEAM MEMBERS:",
+    " "
+   ],
+   "labels": [
+    "LOX S/N",
+    "TEAM MEMBERS"
+   ]
+  }
+ ],
+ "jobs": [
+  {
+   "id": "job1",
+   "title": "30D CANOPY POLISH",
+   "short": "CANOPY POLISH",
+   "side": false,
+   "segs": [
+    "30D CANOPY POLISH\n\nNATURE OF TASK TBCO (AS IN F1400): \n30 DAYS CANOPY POLISH TO BE CARRIED OUT \n\nACTION DONE (AS IN F1400): \n30 DAYS CANOPY POLISH CARRIED OUT I.A.W SN1F-16CJ-2-12JG-00-2 \n\nNEXT DUE:",
+    " \n\nTRADESMAN:",
+    " \nSUPERVISOR:",
+    " \n\nTMDE DESCRIPTION: \nNO TRACEABILTY REQUIRED "
+   ],
+   "labels": [
+    "NEXT DUE",
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "id": "job2",
+   "title": "60D EPU PELLET REPLACEMENT",
+   "short": "EPU PELLET R2",
+   "side": false,
+   "segs": [
+    "60D EPU PELLET REPLACEMENT \n\nNATURE OF TASK TBCO (AS IN F1400): \n60 DAYS EPU LEAK DETECTOR DUE \n\nACTION DONE (AS IN F1400): \n60 DAYS EPU LEAK DETECTOR REPLACEMENT CARRIED OUT I.A.W SN1F-16CJ-2-49JG-00-3 \n\nNEXT DUE:",
+    " \n\nTRADESMAN:",
+    " \nSUPERVISOR:",
+    " \n\nTMDE DESCRIPTION: \nNO TRACEABILTY REQUIRED "
+   ],
+   "labels": [
+    "NEXT DUE",
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "id": "job3",
+   "title": "50 HRLY THROTTLE GRIP INSPECTION",
+   "short": "THROTTLE",
+   "side": false,
+   "segs": [
+    "50 HRLY THROTTLE GRIP INSPECTION \n\nNATURE OF TASK TBCO (AS IN F1400): \n50 HOURLY THROTTLE QUADRANT INSPECTION TO BE CARRIED OUT \n50 HOURLY THROTTLE MINI FORCE CHECK TO BE CARRIED OUT \n\nACTION DONE (AS IN F1400): \n50 HOURLY THROTTLE QUADRANT INSPECTION CARRIED OUT I.A.W SN1F-16CJ-2-70FI-00-21 \n50 HOURLY THROTTLE MINI FORCE CHECK CARRIED OUT I.A.W SN1F-16CJ-2-76JG-00-21 \n\nNEXT DUE:",
+    "            AFH\n\nTRADESMAN:",
+    " \nSUPERVISOR:",
+    " \n\nTMDE DESCRIPTION: \nNO TRACEABILTY REQUIRED "
+   ],
+   "labels": [
+    "NEXT DUE",
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "id": "job4",
+   "title": "370 GAL TANK INSTALLATION AND REMOVAL",
+   "short": "370 GAL WT INSTALLATION/REMOVAL",
+   "side": false,
+   "segs": [
+    "370 GAL TANK INSTALLATION AND REMOVAL\n\nNATURE OF TASK TBCO (AS IN F1400)\n370 GAL EXTERNAL WING TANK TO BE INSTALLED/REMOVED ON STA 4 \n&\n370 GAL EXTERNAL WING TANK TO BE INSTALLED/REMOVED ON STA 6 \n\nACTION DONE (AS IN F1400): \nSTN 4 370 GAL EXT WING TANK \nS/N:",
+    " \nDUE DATE:",
+    " \n\nPYLON S/N:",
+    " \nDUE DATE:",
+    " \n\nAFT PIVOT BOLT S/N:",
+    " \nDUE DATE:",
+    " \n\nSTN 6 370 GAL EXT WING TANK\nS/N:",
+    " \nDUE DATE:",
+    " \n\nPYLON S/N:",
+    " \nDUE DATE:",
+    " \n\nAFT PIVOT BOLT S/N:",
+    " \nDUE DATE:",
+    " \n\nINSTALLED/REMOVED I.A.W SN1F-16CJ-2-28JG-10-2\n\nTRADESMAN:",
+    " \nSUPERVISOR:",
+    " \n\nTMDE DESCRIPTION: \n AFT PIVOT FITTING (FWD BOLT) TMDE \nS/N: \nRANGE: 120-160”LBS \nVALUE: 140”LBS \n\nAFT PIVOT FITTING (AFT BOLT) TMDE \nS/N: \nRANGE: 180-240”LBS \nVALUE: 210”LBS \n\nYAW FITTING TMDE \nS/N: \nRANGE: 40-50 FT LBS \nVALUE: 50 FT LBS \n\nFWD ATTACH BOLT TMDE \nS/N: \nRANGE: 250-280 FT LBS \nVALUE: 265 FT LBS \n\nAFT PIVOT FITTING NUT TMDE \nS/N: \nRANGE: 135-165 FT LBS \nVALUE: 265 FT LBS \n\nPIVOT BOLT NUT TMDE \nS/N: \nRANGE: 135-165 FT LBS \nVALUE: 150 FT LBS "
+   ],
+   "labels": [
+    "STN 4 370 GAL EXT WING TANK - S/N",
+    "STN 4 370 GAL EXT WING TANK - DUE DATE (1)",
+    "STN 4 370 GAL EXT WING TANK - PYLON S/N",
+    "STN 4 370 GAL EXT WING TANK - DUE DATE (2)",
+    "STN 4 370 GAL EXT WING TANK - AFT PIVOT BOLT S/N",
+    "STN 4 370 GAL EXT WING TANK - DUE DATE (3)",
+    "STN 6 370 GAL EXT WING TANK - S/N",
+    "STN 6 370 GAL EXT WING TANK - DUE DATE (1)",
+    "STN 6 370 GAL EXT WING TANK - PYLON S/N",
+    "STN 6 370 GAL EXT WING TANK - DUE DATE (2)",
+    "STN 6 370 GAL EXT WING TANK - AFT PIVOT BOLT S/N",
+    "STN 6 370 GAL EXT WING TANK - DUE DATE (3)",
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "id": "job5",
+   "title": "120D AIRCRAFT WASH",
+   "short": "AC WASH",
+   "side": false,
+   "segs": [
+    "120D AIRCRAFT WASH \n\nNATURE OF TASK TBCO (AS IN F1400): \n120D A/C WASH TO BE CARRIED OUT \n\nACTION DONE (AS IN F1400): \n120D A/C CARRIED OUT I.A.W T.O 1-1-691 \n\nNEXT DUE:",
+    " \n\nTRADESMAN:",
+    " \nSUPERVISOR:",
+    " \n\nTMDE DESCRIPTION: \nNLG RETRACT ACTUATOR ROD TMDE \nS/N: \nRANGE: 30-40”LBS \nVALUE: 35”LBS "
+   ],
+   "labels": [
+    "NEXT DUE",
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "id": "job6",
+   "title": "ATP INSTALLATION AND REMOVAL",
+   "short": "ATP INSTALLATION/REMOVAL",
+   "side": false,
+   "segs": [
+    "ATP INSTALLATION AND REMOVAL \n\nNATURE OF TASK TBCO (AS IN F1400): \nATP & ATP PYLON TO BE INSTALLED/REMOVED ON STN 5B \n\nACTION DONE (AS IN F1400): \nATP PYLON S/N:",
+    " \nINSTALLED/REMOVED ON STN 5B \nI.A.W SN1F-16CJ-2-94JG-60-5 \n\nATP S/N:",
+    " \nINSTALLED/REMOVED ON STN 5B \nI.A.W SN1F-16CJ-2-94JG-60-6 \n\nTRADESMAN:",
+    " \nSUPERVISOR:",
+    " \n\nTMDE DESCRIPTION: \nATP PYLON BOLT TMDE \nS/N: \nRANGE: 275-325 “LBS \nVALUE: 300 “LBS \n\nATP NUT TMDE \nS/N: \nRANGE: 300-420”LBS \nVALUE: 360”LBS \n\nATP NUT TMDE \nS/N: \nRANGE: 660-780”LBS \nVALUE: 720”LBS "
+   ],
+   "labels": [
+    "ATP PYLON S/N",
+    "ATP S/N",
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "id": "job7",
+   "title": "NOSE BUMPER PAD CHANGE",
+   "short": "NOSE BUMPER PAD CHANGE",
+   "side": false,
+   "segs": [
+    "NOSE BUMPER PAD CHANGE\n\nNATURE OF TASK TBCO (AS IN F1400)\nNOSEWHEEL ASSY BUMPER PAD FOUND WORN TO LIMIT\n\nACTION DONE (AS IN F1400)\nREPLACMENT OF NOSEWHEEL ASSY BUMPER PAD CARRIED OUT I.A.W SN1F-16CJ-2-32JG-30-2\n\nTRADESMAN:",
+    "\nSUPERVISOR:",
+    "\n\nTMDE DESCRIPTION\nNO TRACEABILTY REQUIRED"
+   ],
+   "labels": [
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "id": "job8",
+   "title": "NOSE TIRE CHANGE (NTC)",
+   "short": "NOSE TIRE CHANGE",
+   "side": false,
+   "segs": [
+    "NOSE TIRE CHANGE (NTC)\n\nNATURE OF TASK TBCO (AS IN F1400)\nNOSE TIRE FOUND WORN TO LIMIT\n\nACTION DONE (AS IN F1400)\n‘U/S’ NOSE WHEEL ASSEMBLY\nS/N:",
+    "\nREMOVED\n\n‘S’ NOSE WHEEL ASSEMBLY\nS/N:",
+    "\nINSTALLED\n\nI.A.W SN1F-16CJ-2-32JG-40-1\n\nTOTAL LANDING (DIFFERENCE):",
+    "\n\nTRADESMAN:",
+    "\nSUPERVISOR:",
+    "\nIPI:",
+    "\n\nTMDE DESCRIPTION\nAXLE NUT TMDE\nS/N:\nRANGE: 150”LBS\nVALUE: 150”LBS\n\nAXLE NUT TMDE\nS/N:\nRANGE: 300”LBS\nVALUE: 300”LBS\n\nINBOARD SPACER VERNIER CALIPERS TMDE\nS/N:\nRANGE: < 2.365”\nVALUE: \n\nOUTBOARD SPACER VERNIER CALIPERS TMDE\nS/N:\nRANGE: < 2.125”\nVALUE: \nAXLE LENGTH VERNIER CALIPERS TMDE\nS/N:\nRANGE: < 3.875”\nVALUE: "
+   ],
+   "labels": [
+    "‘U/S’ NOSE WHEEL ASSEMBLY - S/N",
+    "‘S’ NOSE WHEEL ASSEMBLY - S/N",
+    "TOTAL LANDING (DIFFERENCE)",
+    "TRADESMAN",
+    "SUPERVISOR",
+    "IPI"
+   ]
+  },
+  {
+   "id": "job9",
+   "title": "LH/RH MAIN TIRE CHANGE",
+   "short": "*TIRE CHANGE",
+   "side": true,
+   "segs": [
+    "LH/RH MAIN TIRE CHANGE \n\nNATURE OF TASK TBCO (AS IN F1400)\nLH/RH MAIN TIRE FOUND WORN TO LIMIT\n\nACTION DONE (AS IN F1400)\n‘U/S’ LH/RH MAIN WHEEL ASSEMBLY\nS/N:",
+    "\nREMOVED\n\n‘S’ LH/RH MAIN WHEEL ASSEMBLY\nS/N:",
+    "\nINSTALLED\n\nI.A.W SN1F-16CJ-2-32JG-40-1\n\nU/S WHEEL LOCATED IN PDS:",
+    " \nTOTAL LANDING (DIFFERENCE):",
+    "\n\nTRADESMAN:",
+    "\nSUPERVISOR:",
+    "\nIPI:",
+    "\n\nTMDE DESCRIPTION\nAXLE NUT TMDE\nS/N:\nRANGE: 420”LBS\nVALUE: 420”LBS\n\nAXLE NUT TMDE\nS/N:\nRANGE: 840”LBS\nVALUE: 840”LBS"
+   ],
+   "labels": [
+    "‘U/S’ LH/RH MAIN WHEEL ASSEMBLY - S/N",
+    "‘S’ LH/RH MAIN WHEEL ASSEMBLY - S/N",
+    "U/S WHEEL LOCATED IN PDS",
+    "TOTAL LANDING (DIFFERENCE)",
+    "TRADESMAN",
+    "SUPERVISOR",
+    "IPI"
+   ]
+  },
+  {
+   "id": "job10",
+   "title": "300 GAL CENTRELINE TANK INSTALLATION AND REMOVAL",
+   "short": "300 GAL CTL TANK INSTALLATION/REMOVAL",
+   "side": false,
+   "segs": [
+    "300 GAL CENTRELINE TANK INSTALLATION AND REMOVAL\n\nNATURE OF TASK TBCO (AS IN F1400)\nCENTRELINE PYLON FUEL AIR DISCONNEXT VALVE TO BE INSTALLED/REMOVED\nSTN 5 300 GAL EXTERNAL CENTRELINE TANK TO BE INSTALLED/REMOVED\n\nACTION DONE (AS IN F1400)\nSTN 5 300 GAL EXTERNAL CENTRELINE TANK\nS/N:",
+    "\nDUE DATE:",
+    "\nAFT CONE DUE DATE:",
+    "\n\nAFT PIVOT BOLT \nS/N:",
+    "\nDUE DATE:",
+    "\n\nINSTALL/REMOVED \nI.A.W SN1F-16CJ-2-28JG-10-2\nINSTALLATION\n\nTRADESMAN:",
+    "\nSUPERVISOR:",
+    "\n\nTMDE DESCRIPTION\nPIVOT BOLT NUT TMDE \nS/N:\nRANGE: 135-165 FT LBS\nVALUE: 150 FT LBS\n\nAFT PIVOT FITTING NUT TMDE \nS/N:\nRANGE: 135-165 FT LBS\nVALUE: 150 FT LBS\n\nPYLON FUEL/AIR DISCONNECT VALVE TMDE \nS/N:\nRANGE: 110-140”LBS\nVALUE: 130“LBS"
+   ],
+   "labels": [
+    "STN 5 300 GAL EXTERNAL CENTRELINE TANK - S/N",
+    "STN 5 300 GAL EXTERNAL CENTRELINE TANK - DUE DATE",
+    "STN 5 300 GAL EXTERNAL CENTRELINE TANK - AFT CONE DUE DATE",
+    "AFT PIVOT BOLT - S/N",
+    "AFT PIVOT BOLT - DUE DATE",
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  },
+  {
+   "id": "job11",
+   "title": "CFT INSTALLATION/REMOVAL",
+   "short": "CFT INSTALLATION/REMOVAL",
+   "side": false,
+   "segs": [
+    "CFT INSTALLATION/REMOVAL\n\nNATURE OF TASK TBCO (AS IN F1400)\nLH CFT FWD AND AFT SEGMENT TO BE INSTALLED/REMOVED I.A.W SN1F-16CJ-2-28JG-10-2\n\nRH CFT FWD AND AFT SEGMENT TO BE INSTALLED/REMOVED I.A.W SN1F-16CJ-2-28JG-10-2\n\nACTION DONE (AS IN F1400)\nLH CFT FWD AND AFT SEGMENT TO BE INSTALLED/REMOVED I.A.W SN1F-16CJ-2-28JG-10-2\n\nRH CFT FWD AND AFT SEGMENT TO BE INSTALLED/REMOVED I.A.W SN1F-16CJ-2-28JG-10-2\n\nS/N:",
+    "\nBS DUE:",
+    "\n\nTRADESMAN:",
+    "\nSUPERVISOR:",
+    "\n\nTMDE DESCRIPTION\nTMDE S/N:\nRANGE:\nVALUE:"
+   ],
+   "labels": [
+    "S/N",
+    "BS DUE",
+    "TRADESMAN",
+    "SUPERVISOR"
+   ]
+  }
+ ],
+ "misc": [
+  {
+   "id": "misc1",
+   "title": "ADDL OPENED/CLOSED",
+   "short": "",
+   "side": false,
+   "segs": [
+    "ADDL OPENED/CLOSED:",
+    " \n\nADDL DESCRIPTION:",
+    " \n\nSECTION 6\nBOOKLET NO:",
+    "\nPG:",
+    "\nS/N:",
+    "\n\nSECTION 3\nBOOKLET NO:",
+    "\nPG:",
+    "\nS/N:",
+    "\n\nSIGNED BY:",
+    "\nPERIOD OF DEFERMENT:",
+    ""
+   ],
+   "labels": [
+    "ADDL OPENED/CLOSED",
+    "ADDL DESCRIPTION",
+    "Section 6 - BOOKLET NO",
+    "Section 6 - PG",
+    "Section 6 - S/N",
+    "Section 3 - BOOKLET NO",
+    "Section 3 - PG",
+    "Section 3 - S/N",
+    "SIGNED BY",
+    "PERIOD OF DEFERMENT"
+   ]
+  },
+  {
+   "id": "misc2",
+   "title": "LIMITATION OPENED/CLOSED",
+   "short": "",
+   "side": false,
+   "segs": [
+    "LIMITATION OPENED/CLOSED:",
+    " \n\nLIMITATION DESCRIPTION:",
+    " \n\nSECTION 6\nBOOKLET NO:",
+    "\nPG:",
+    "\nS/N:",
+    "\n\nSECTION 2\nBOOKLET NO:",
+    "\nPG:",
+    "\nS/N:",
+    "\n\nSIGNED BY:",
+    "\nPERIOD OF LIMITATION:",
+    ""
+   ],
+   "labels": [
+    "LIMITATION OPENED/CLOSED",
+    "LIMITATION DESCRIPTION",
+    "Section 6 - BOOKLET NO",
+    "Section 6 - PG",
+    "Section 6 - S/N",
+    "Section 2 - BOOKLET NO",
+    "Section 2 - PG",
+    "Section 2 - S/N",
+    "SIGNED BY",
+    "PERIOD OF LIMITATION"
+   ]
+  },
+  {
+   "id": "misc3",
+   "title": "DEFECT (FOUND BEFORE FLIGHT BY PILOT)",
+   "short": "",
+   "side": false,
+   "segs": [
+    "DEFECT (FOUND BEFORE FLIGHT BY PILOT)\n\nSECTION 6 \nBOOKLET NO:",
+    " \nPG:",
+    " \nS/N:",
+    " \n\nCHANGE OF SERVICEABILITY LOG \nDESCRIPTION:",
+    " \n\nOPENED BY:",
+    " \nDATE/TIME:",
+    " \n\nREPAIR LOG \nDESCRIPTION:",
+    " \n\nOPENED BY:",
+    " "
+   ],
+   "labels": [
+    "Section 6 - BOOKLET NO",
+    "Section 6 - PG",
+    "Section 6 - S/N",
+    "Change Of Serviceability Log - DESCRIPTION",
+    "Change Of Serviceability Log - OPENED BY",
+    "Change Of Serviceability Log - DATE/TIME",
+    "Repair Log - DESCRIPTION",
+    "Repair Log - OPENED BY"
+   ]
+  },
+  {
+   "id": "misc4",
+   "title": "DEFECT (FOUND AFTER FLIGHT BY PILOT)",
+   "short": "",
+   "side": false,
+   "segs": [
+    "DEFECT (FOUND AFTER FLIGHT BY PILOT)\n\nSECTION 6 \nBOOKLET NO:",
+    " \nPG:",
+    " \nS/N:",
+    " \n\nCHANGE OF SERVICEABILITY LOG \nDESCRIPTION:",
+    " \n\nOPENED BY:",
+    " \nDATE/TIME:",
+    " \n\nREPAIR LOG \nDESCRIPTION:",
+    " \n\nOPENED BY:",
+    " "
+   ],
+   "labels": [
+    "Section 6 - BOOKLET NO",
+    "Section 6 - PG",
+    "Section 6 - S/N",
+    "Change Of Serviceability Log - DESCRIPTION",
+    "Change Of Serviceability Log - OPENED BY",
+    "Change Of Serviceability Log - DATE/TIME",
+    "Repair Log - DESCRIPTION",
+    "Repair Log - OPENED BY"
+   ]
+  },
+  {
+   "id": "misc5",
+   "title": "DEFECT (FOUND BEFORE FLIGHT BY SERV. MAINT. CREW)",
+   "short": "",
+   "side": false,
+   "segs": [
+    "DEFECT (FOUND BEFORE FLIGHT BY SERV. MAINT. CREW)\n\nSECTION 6 \nBOOKLET NO:",
+    " \nPG:",
+    " \nS/N:",
+    " \n\nCHANGE OF SERVICEABILITY LOG \nDESCRIPTION:",
+    " \n\nOPENED BY:",
+    " \nDATE/TIME:",
+    " \n\nREPAIR LOG \nDESCRIPTION:",
+    " \n\nOPENED BY:",
+    " "
+   ],
+   "labels": [
+    "Section 6 - BOOKLET NO",
+    "Section 6 - PG",
+    "Section 6 - S/N",
+    "Change Of Serviceability Log - DESCRIPTION",
+    "Change Of Serviceability Log - OPENED BY",
+    "Change Of Serviceability Log - DATE/TIME",
+    "Repair Log - DESCRIPTION",
+    "Repair Log - OPENED BY"
+   ]
+  },
+  {
+   "id": "misc6",
+   "title": "DEFECT (FOUND AFTER FLIGHT BY SERV. MAINT. CREW)",
+   "short": "",
+   "side": false,
+   "segs": [
+    "DEFECT (FOUND AFTER FLIGHT BY SERV. MAINT. CREW)\n\nSECTION 6 \nBOOKLET NO:",
+    " \nPG:",
+    " \nS/N:",
+    " \n\nCHANGE OF SERVICEABILITY LOG \nDESCRIPTION:",
+    " \n\nOPENED BY:",
+    " \nDATE/TIME:",
+    " \n\nREPAIR LOG \nDESCRIPTION:",
+    " \n\nOPENED BY:",
+    " "
+   ],
+   "labels": [
+    "Section 6 - BOOKLET NO",
+    "Section 6 - PG",
+    "Section 6 - S/N",
+    "Change Of Serviceability Log - DESCRIPTION",
+    "Change Of Serviceability Log - OPENED BY",
+    "Change Of Serviceability Log - DATE/TIME",
+    "Repair Log - DESCRIPTION",
+    "Repair Log - OPENED BY"
+   ]
+  },
+  {
+   "id": "misc7",
+   "title": "SECTION 6 (GENERAL ENTRY)",
+   "short": "",
+   "side": false,
+   "segs": [
+    "SECTION 6 \nBOOKLET NO:",
+    " \nPG:",
+    " \nS/N:",
+    " \n\nCHANGE OF SERVICEABILITY LOG \nDESCRIPTION:",
+    " \nOPENED BY:",
+    " \nDATE/TIME:",
+    " \n\nREPAIR LOG \nDESCRIPTION:",
+    " \nOPENED BY:",
+    " \n"
+   ],
+   "labels": [
+    "Section 6 - BOOKLET NO",
+    "Section 6 - PG",
+    "Section 6 - S/N",
+    "Change Of Serviceability Log - DESCRIPTION",
+    "Change Of Serviceability Log - OPENED BY",
+    "Change Of Serviceability Log - DATE/TIME",
+    "Repair Log - DESCRIPTION",
+    "Repair Log - OPENED BY"
+   ]
+  }
+ ]
+}
