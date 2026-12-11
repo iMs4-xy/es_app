@@ -108,13 +108,13 @@ Pre-built files are on the **Releases** page of this repository.
 
 **Android**
 
-1. Download `FLC-ES.apk` to the phone.
+1. Download `FLC_ES_and.apk` to the phone.
 2. Open it. If Android blocks the install, allow installs from that app (your browser or files app) and try again.
 3. If Play Protect warns that the app is unknown, choose to install anyway. It isn't from the Play Store.
 
 **Windows**
 
-1. Download `FLC-ES-Windows.zip` and extract all files (right-click, **Extract All**).
+1. Download `FLC_ES_win.zip` and extract all files (right-click, **Extract All**).
 2. Open the extracted folder and run `es_app.exe`. Keep it in the folder with the other files.
 3. If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**.
 4. If a `.dll` file is reported missing, install the Microsoft Visual C++ Redistributable and try again.
