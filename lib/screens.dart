@@ -45,7 +45,7 @@ class _SetupScreenState extends State<SetupScreen> {
   Widget build(BuildContext context) {
     return PageShell(
       title: 'Welcome',
-      sub: 'Step 1 of 1',
+      sub: 'First time only',
       children: [
         const Text('Tell the app who you are once. It fills this into every form for you, and you can change it later in Settings.',
             style: _bodyStyle),

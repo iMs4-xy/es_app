@@ -4,9 +4,9 @@ import 'package:archive/archive.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'models.dart';
 
-const int kMaxServicings = 8; 
-const int kMaxPerJobSheet = 10; 
-const int kMaxJobSheets = 2; 
+const int kMaxServicings = 8; // sheets PPOS 1..8 exist in the template
+const int kMaxPerJobSheet = 10; // 10 job slots per JOBS sheet
+const int kMaxJobSheets = 2; // sheets JOBS 1..2 exist in the template
 
 String _esc(String t) {
   return t
@@ -16,6 +16,8 @@ String _esc(String t) {
       .replaceAll('>', '&gt;');
 }
 
+/// Holds the XML text of each worksheet (sheet1.xml ... sheet10.xml) and writes text into cells.
+/// Sheet numbers: PPOS 1..8 are 1..8, JOBS 1..2 are 9..10.
 class _Filler {
   final Map<int, String> sheets = {};
 
@@ -44,7 +46,7 @@ String _read(Archive a, String name) {
   return utf8.decode(f.content as List<int>);
 }
 
-
+/// Fills the DATE_AND_TAIL template with everything entered for one jet.
 Future<Uint8List> buildWorkbook(Jet jet) async {
   final data = await rootBundle.load('assets/template.xlsx');
   final bytes = data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes);
@@ -62,7 +64,7 @@ Future<Uint8List> buildWorkbook(Jet jet) async {
     }
   }
 
-  // ---- Servicings ----
+  // ---- Servicings: one PPOS sheet each ----
   final servicings = jet.servicings.take(kMaxServicings).toList();
   for (var i = 0; i < servicings.length; i++) {
     _fillServicing(f, i + 1, jet, servicings[i]);
@@ -108,7 +110,7 @@ Future<Uint8List> buildWorkbook(Jet jet) async {
   // ---- Work out which sheets to drop (the ones nobody used) ----
   var keepPpos = servicings.length;
   if (keepPpos == 0 && jobSheets == 0) {
-    keepPpos = 1; // never produce an empty
+    keepPpos = 1; // never produce an empty workbook
   }
   final remove = <int>{};
   for (var n = 1; n <= kMaxServicings; n++) {

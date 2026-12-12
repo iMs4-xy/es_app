@@ -14,7 +14,7 @@ List<String> _list(dynamic v, int n) {
   return out;
 }
 
-
+/// One pre-written wording from the template's appendix (an operation, a job or a misc entry).
 class Tpl {
   final String id;
   final String title;
@@ -41,6 +41,8 @@ class Tpl {
         labels: List<String>.from(j['labels'] as List),
       );
 
+  /// Builds the text that goes into the Excel cell: the fixed wording with
+  /// each typed value placed after its label.
   String render(List<String> values, {String sideChoice = ''}) {
     final b = StringBuffer();
     for (var i = 0; i < segs.length; i++) {
@@ -178,6 +180,7 @@ class Servicing {
 
   bool get isOthers => type.toUpperCase().startsWith('OTHERS');
 
+  /// Short name used in the file name.
   String get shortName {
     if (isOthers) {
       return specify.trim().isNotEmpty ? specify.trim() : 'OTHERS';
@@ -257,6 +260,7 @@ class Jet {
     return jet;
   }
 
+  /// Short job names for the file name, e.g. "NOSE TIRE CHANGE".
   List<String> get jobNames {
     final out = <String>[];
     for (final e in jobs) {
@@ -273,6 +277,7 @@ class Jet {
     return out;
   }
 
+  /// File name in the form "221225 - 696 BF, NOSE TIRE CHANGE.xlsx".
   String get fileName {
     final parts = <String>[];
     for (final s in servicings) {

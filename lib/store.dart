@@ -3,6 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'models.dart';
 
+/// Keeps rank/name and the in-progress jet files on the device (works offline).
 class Store extends ChangeNotifier {
   Store._();
   static final Store instance = Store._();
@@ -48,6 +49,7 @@ class Store extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Today's date as DDMMYY, e.g. 221225.
   String todayCode() {
     final d = DateTime.now();
     String two(int n) => n.toString().padLeft(2, '0');
